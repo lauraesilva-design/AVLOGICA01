@@ -1,0 +1,39 @@
+*{
+     padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+h1{
+    font-family: "BBH Sans Bogle", sans-serif;
+    color: black;
+}
+body{
+     font-family: "Roboto", sans-serif;
+     background-color: rgb(206, 113, 163);
+     color: aliceblue;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     min-height: 100vh;
+}
+div{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     
+     
+}
+button{
+     padding: 10px;
+     background-color: aliceblue;
+     border-bottom: 10px;
+     border:2px solid rgb(255, 255, 255);
+}
+h2{
+    color: black;
+}
